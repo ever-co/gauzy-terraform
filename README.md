@@ -13,7 +13,12 @@ Terraform for [Ever Gauzy Platform](https://github.com/ever-co/ever-gauzy).
 
 ## 🔗 Links
 
+#### Terraform Modules
+
 - **<https://github.com/ever-co/ever-gauzy-terraform-aws>** - Ever® Gauzy™ Terraform for AWS
+
+#### Other Links
+
 - **<https://gauzy.co>** - get more information about Ever Gauzy Platform.
 - **<https://ever.co>** - get more information about our company products.
 
