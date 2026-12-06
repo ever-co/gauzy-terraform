@@ -9,13 +9,13 @@
 
 ## 🌟 What is it
 
-Terraform for [Ever Gauzy Platform](https://github.com/ever-co/ever-gauzy).
+Terraform for [Ever Gauzy Platform](https://github.com/ever-co/gauzy).
 
 ## 🔗 Links
 
 #### Terraform Modules
 
-- **<https://github.com/ever-co/ever-gauzy-terraform-aws>** - Ever® Gauzy™ Terraform for AWS
+- **<https://github.com/ever-co/gauzy-terraform-aws>** - Ever® Gauzy™ Terraform for AWS
 
 #### Other Links
 
@@ -46,13 +46,13 @@ If you discover any issue regarding security, please disclose the information re
 
 ## 🛡️ License
 
-We support the open-source community. If you're building awesome non-profit/open-source projects, we're happy to help and will provide (subject to [acceptance criteria](https://github.com/ever-co/ever-gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)) Enterprise edition license and free hosting option! Feel free to contact us at <mailto:ever@ever.co> to make a request. More details are explained in our [Wiki](https://github.com/ever-co/ever-gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects).
+We support the open-source community. If you're building awesome non-profit/open-source projects, we're happy to help and will provide (subject to [acceptance criteria](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)) Enterprise edition license and free hosting option! Feel free to contact us at <mailto:ever@ever.co> to make a request. More details are explained in our [Wiki](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects).
 
 ### Ever Gauzy Platform License
 
-- [Ever® Gauzy™ Platform Community Edition](https://github.com/ever-co/ever-gauzy/blob/master/LICENSE.md#gauzy-platform-community-edition-license)
-- [Ever® Gauzy™ Platform Small Business](https://github.com/ever-co/ever-gauzy/blob/master/LICENSE.md#gauzy-platform-small-business-license)
-- [Ever® Gauzy™ Platform Enterprise](https://github.com/ever-co/ever-gauzy/blob/master/LICENSE.md#gauzy-platform-enterprise-license)
+- [Ever® Gauzy™ Platform Community Edition](https://github.com/ever-co/gauzy/blob/master/LICENSE.md#gauzy-platform-community-edition-license)
+- [Ever® Gauzy™ Platform Small Business](https://github.com/ever-co/gauzy/blob/master/LICENSE.md#gauzy-platform-small-business-license)
+- [Ever® Gauzy™ Platform Enterprise](https://github.com/ever-co/gauzy/blob/master/LICENSE.md#gauzy-platform-enterprise-license)
 
 #### The default Ever® Gauzy™ Platform license, without a valid Ever® Gauzy™ Platform Enterprise or Ever® Gauzy™ Platform Small Business License agreement, is the Ever® Gauzy™ Platform Community Edition License
 
@@ -75,7 +75,7 @@ All other brand and product names are trademarks, registered trademarks or servi
 
 ## 💪 Thanks to our Contributors
 
-<img src="https://contributors-img.web.app/image?repo=ever-co/ever-gauzy" />
+<img src="https://contributors-img.web.app/image?repo=ever-co/gauzy" />
 
 ## ❤️ Powered By
 
